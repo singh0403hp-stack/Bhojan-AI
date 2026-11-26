@@ -34,9 +34,9 @@ st.markdown("""
  
 # 🔐 Require Login
  
-if "logged_in" not in st.session_state or not st.session_state.logged_in:
+if not st.session_state.get("logged_in", False):
     st.warning("Please login first.")
-    st.switch_page("front.py")
+    st.switch_page("app.py")
     st.stop()
 
 

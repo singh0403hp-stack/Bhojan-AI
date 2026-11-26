@@ -31,4 +31,4 @@ def render_navbar():
                 st.session_state.logged_in = False
                 st.session_state.username = None
                 st.session_state.Name = None
-                st.switch_page("front.py")
+                st.switch_page("app.py")
